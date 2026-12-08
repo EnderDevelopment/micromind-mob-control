@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mindchip",
+  "version": "1.0.0",
+  "name": "Mindchip Control",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.mindchip.MindchipMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
